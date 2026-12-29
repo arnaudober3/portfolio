@@ -1,0 +1,395 @@
+<svg aria-hidden="true" viewBox="0 0 800 500" preserveAspectRatio="xMidYMid slice">
+<defs>
+<linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+<stop offset="0" style="stop-color:var(--s1)"/>
+<stop offset="1" style="stop-color:var(--s2)"/></linearGradient>
+<clipPath id="pane">
+<rect x="214" y="74" width="372" height="168"/></clipPath></defs>
+<rect width="800" height="500" style="fill:var(--r1)"/>
+<g clip-path="url(#pane)">
+<rect x="214" y="74" width="372" height="146" fill="url(#sky)"/>
+<g style="opacity:var(--st)">
+<circle cx="244" cy="92" r="1.4" fill="#fff"/>
+<circle cx="306" cy="84" r="1.3" fill="#fff"/>
+<circle cx="262" cy="136" r="1.2" fill="#fff"/>
+<circle cx="364" cy="92" r="1.3" fill="#fff"/>
+<circle cx="440" cy="86" r="1.4" fill="#fff"/>
+<circle cx="446" cy="146" r="1.2" fill="#fff"/>
+<circle cx="484" cy="98" r="1.5" fill="#fff"/>
+<circle cx="548" cy="88" r="1.3" fill="#fff"/>
+<circle cx="560" cy="128" r="1.2" fill="#fff"/></g>
+<g class="disc">
+<g style="transform:translate(var(--mx),var(--my))">
+<circle r="30" fill="#E7EDF8" opacity=".14"/>
+<circle r="17" fill="#E7EDF8"/>
+<circle cx="-5" cy="-4" r="4" fill="#C6D0E4"/>
+<circle cx="6" cy="5" r="3" fill="#C6D0E4"/>
+<circle cx="4" cy="-8" r="1.8" fill="#C6D0E4"/></g>
+<g style="transform:translate(var(--sx),var(--sy))">
+<circle r="32" style="fill:var(--sun);opacity:.25"/>
+<circle r="21" style="fill:var(--sun)"/></g></g>
+<g class="c3">
+<g transform="translate(302 128) scale(.62)">
+<path d="M8 44C-3 44-4 30 8 28 8 14 26 8 36 16 42-2 72-4 78 14 92 8 106 18 104 29 118 28 120 44 108 44Z" style="fill:var(--cd)"/>
+<path d="M8 44C0 44-1 35 8 34 22 31 30 37 41 35 54 29 64 37 77 35 90 31 101 36 113 38 114 41 112 44 108 44Z" style="fill:var(--ce)"/></g></g>
+<g class="c4">
+<g transform="translate(438 90) scale(0.86)">
+<path d="M8 44C-3 44-4 30 8 28 8 14 26 8 36 16 42-2 72-4 78 14 92 8 106 18 104 29 118 28 120 44 108 44Z" style="fill:var(--cd)"/>
+<path d="M8 44C0 44-1 35 8 34 22 31 30 37 41 35 54 29 64 37 77 35 90 31 101 36 113 38 114 41 112 44 108 44Z" style="fill:var(--ce)"/></g></g>
+<path style="fill:var(--h0)" d="M206 214 300 196l80-4 60-12 46-32 18-7 13 12 11 24 34 14 40 10v24H206Z"/>
+<path d="M490 146l14-5 13 12 11 24-18-7-7-13Z" fill="#fff" opacity=".2"/>
+<path d="M462 165 486 148l18-7 13 12 8 17-8-5-8 8-9-9-9 9-9-7-8 6-10-7Z" style="fill:var(--sc);opacity:var(--sn)"/>
+<path style="fill:var(--h1)" d="M206 210c70-14 130-8 194-4s130 0 194-10v60H206Z"/>
+<path d="M306 212v-13.6" fill="none" stroke-width="2" style="stroke:var(--bk)"/>
+<circle cx="306" cy="196.8" r="8" style="fill:var(--tf)"/>
+<path d="M298 196.8a8 8 0 0 0 16 0c-4 2.8 -12 2.8 -16 0Z" fill="#000" opacity=".1"/>
+<path d="M334 210c-4.4 0 -5.3 -11 0 -22 5.3 11 4.4 22 0 22Z" style="fill:var(--cy)"/>
+<path d="M342 211c-3.2 0 -3.8 -8 0 -16 3.8 8 3.2 16 0 16Z" style="fill:var(--cy)"/>
+<path d="M466 210v-15.3" fill="none" stroke-width="2" style="stroke:var(--bk)"/>
+<circle cx="466" cy="192.9" r="9" style="fill:var(--tf)"/>
+<path d="M457 192.9a9 9 0 0 0 18 0c-4.5 3.1 -13.5 3.1 -18 0Z" fill="#000" opacity=".1"/>
+<path d="M496 210c-4.8 0 -5.8 -12 0 -24 5.8 12 4.8 24 0 24Z" style="fill:var(--cy)"/>
+<path d="M505 210c-3.4 0 -4.1 -8.5 0 -17 4.1 8.5 3.4 17 0 17Z" style="fill:var(--cy)"/>
+<path d="M571 206v-17" fill="none" stroke-width="2" style="stroke:var(--bk)"/>
+<circle cx="571" cy="187" r="10" style="fill:var(--tf)"/>
+<path d="M561 187a10 10 0 0 0 20 0c-5 3.5 -15 3.5 -20 0Z" fill="#000" opacity=".1"/>
+<path d="M226 212c-4 0 -4.8 -10 0 -20 4.8 10 4 20 0 20Z" style="fill:var(--cy)"/>
+<path style="fill:var(--h2)" d="M206 222c80-10 300-10 388-4v40H206Z"/>
+<g fill="none" stroke-width="3" stroke-linecap="round" stroke-dasharray="6 4" style="stroke:var(--rw);opacity:.85">
+<path d="M322 224 172 248"/>
+<path d="M335 224 210 248"/>
+<path d="M348 224 248 248"/>
+<path d="M361 224 286 248"/>
+<path d="M374 224 324 248"/>
+<path d="M387 224 362 248"/>
+<path d="M400 224 400 248"/>
+<path d="M413 224 438 248"/>
+<path d="M426 224 476 248"/>
+<path d="M439 224 514 248"/>
+<path d="M452 224 552 248"/>
+<path d="M465 224 590 248"/>
+<path d="M478 224 628 248"/></g>
+<g>
+<path d="M206 82C236 86 264 98 298 119" fill="none" stroke-width="5" stroke-linecap="round" style="stroke:var(--bk)"/>
+<path d="M236 89C250 83 262 83 278 86M262 99C268 110 270 118 268 129M282 109C292 107 300 108 309 113" fill="none" stroke-width="3" stroke-linecap="round" style="stroke:var(--bk)"/>
+<path transform="translate(296 120) rotate(40)" d="M0 0C4-7 13-7 18 0 13 7 4 7 0 0Z" style="fill:var(--lc);opacity:clamp(0,var(--lv) - 0,1)"/>
+<path transform="translate(268 128) rotate(95)" d="M0 0C4-7 13-7 18 0 13 7 4 7 0 0Z" style="fill:var(--lc);opacity:clamp(0,var(--lv) - 1,1)"/>
+<path transform="translate(246 83) rotate(-35)" d="M0 0C4-7 13-7 18 0 13 7 4 7 0 0Z" style="fill:var(--lc);opacity:clamp(0,var(--lv) - 2,1)"/>
+<path transform="translate(308 113) rotate(-5)" d="M0 0C4-7 13-7 18 0 13 7 4 7 0 0Z" style="fill:var(--lc);opacity:clamp(0,var(--lv) - 3,1)"/>
+<path transform="translate(276 86) rotate(-20)" d="M0 0C4-7 13-7 18 0 13 7 4 7 0 0Z" style="fill:var(--lc);opacity:clamp(0,var(--lv) - 4,1)"/>
+<path transform="translate(232 95) rotate(70)" d="M0 0C4-7 13-7 18 0 13 7 4 7 0 0Z" style="fill:var(--lc);opacity:clamp(0,var(--lv) - 5,1)"/>
+<path transform="translate(284 110) rotate(-60)" d="M0 0C4-7 13-7 18 0 13 7 4 7 0 0Z" style="fill:var(--lc);opacity:clamp(0,var(--lv) - 6,1)"/>
+<path transform="translate(268 112) rotate(20)" d="M0 0C4-7 13-7 18 0 13 7 4 7 0 0Z" style="fill:var(--lc);opacity:clamp(0,var(--lv) - 7,1)"/>
+<path transform="translate(258 97) rotate(110)" d="M0 0C4-7 13-7 18 0 13 7 4 7 0 0Z" style="fill:var(--lc);opacity:clamp(0,var(--lv) - 8,1)"/>
+<path transform="translate(290 116) rotate(100)" d="M0 0C4-7 13-7 18 0 13 7 4 7 0 0Z" style="fill:var(--lc);opacity:clamp(0,var(--lv) - 9,1)"/>
+<path transform="translate(262 85) rotate(30)" d="M0 0C4-7 13-7 18 0 13 7 4 7 0 0Z" style="fill:var(--lc);opacity:clamp(0,var(--lv) - 10,1)"/>
+<path transform="translate(250 92) rotate(-70)" d="M0 0C4-7 13-7 18 0 13 7 4 7 0 0Z" style="fill:var(--lc);opacity:clamp(0,var(--lv) - 11,1)"/>
+<path transform="translate(272 122) rotate(160)" d="M0 0C4-7 13-7 18 0 13 7 4 7 0 0Z" style="fill:var(--lc);opacity:clamp(0,var(--lv) - 12,1)"/>
+<path transform="translate(302 110) rotate(-50)" d="M0 0C4-7 13-7 18 0 13 7 4 7 0 0Z" style="fill:var(--lc);opacity:clamp(0,var(--lv) - 13,1)"/>
+<path transform="translate(238 90) rotate(-55)" d="M0 0C4-7 13-7 18 0 13 7 4 7 0 0Z" style="fill:var(--lc);opacity:clamp(0,var(--lv) - 14,1)"/>
+<path transform="translate(280 106) rotate(60)" d="M0 0C4-7 13-7 18 0 13 7 4 7 0 0Z" style="fill:var(--lc);opacity:clamp(0,var(--lv) - 15,1)"/>
+<g transform="translate(247 81)" style="opacity:clamp(0,var(--bn) - 0,1)">
+<circle cx="0" cy="-4" r="3.4" style="fill:var(--bc)"/>
+<circle cx="3.8" cy="-1.2" r="3.4" style="fill:var(--bc)"/>
+<circle cx="2.4" cy="3.2" r="3.4" style="fill:var(--bc)"/>
+<circle cx="-2.4" cy="3.2" r="3.4" style="fill:var(--bc)"/>
+<circle cx="-3.8" cy="-1.2" r="3.4" style="fill:var(--bc)"/>
+<circle r="2" style="fill:var(--bd)"/></g>
+<g transform="translate(276 85)" style="opacity:clamp(0,var(--bn) - 1,1)">
+<circle cx="0" cy="-4" r="3.4" style="fill:var(--bc)"/>
+<circle cx="3.8" cy="-1.2" r="3.4" style="fill:var(--bc)"/>
+<circle cx="2.4" cy="3.2" r="3.4" style="fill:var(--bc)"/>
+<circle cx="-2.4" cy="3.2" r="3.4" style="fill:var(--bc)"/>
+<circle cx="-3.8" cy="-1.2" r="3.4" style="fill:var(--bc)"/>
+<circle r="2" style="fill:var(--bd)"/></g>
+<g transform="translate(262 100)" style="opacity:clamp(0,var(--bn) - 2,1)">
+<circle cx="0" cy="-4" r="3.4" style="fill:var(--bc)"/>
+<circle cx="3.8" cy="-1.2" r="3.4" style="fill:var(--bc)"/>
+<circle cx="2.4" cy="3.2" r="3.4" style="fill:var(--bc)"/>
+<circle cx="-2.4" cy="3.2" r="3.4" style="fill:var(--bc)"/>
+<circle cx="-3.8" cy="-1.2" r="3.4" style="fill:var(--bc)"/>
+<circle r="2" style="fill:var(--bd)"/></g>
+<g transform="translate(296 117)" style="opacity:clamp(0,var(--bn) - 3,1)">
+<circle cx="0" cy="-4" r="3.4" style="fill:var(--bc)"/>
+<circle cx="3.8" cy="-1.2" r="3.4" style="fill:var(--bc)"/>
+<circle cx="2.4" cy="3.2" r="3.4" style="fill:var(--bc)"/>
+<circle cx="-2.4" cy="3.2" r="3.4" style="fill:var(--bc)"/>
+<circle cx="-3.8" cy="-1.2" r="3.4" style="fill:var(--bc)"/>
+<circle r="2" style="fill:var(--bd)"/></g>
+<g transform="translate(268 127)" style="opacity:clamp(0,var(--bn) - 4,1)">
+<circle cx="0" cy="-4" r="3.4" style="fill:var(--bc)"/>
+<circle cx="3.8" cy="-1.2" r="3.4" style="fill:var(--bc)"/>
+<circle cx="2.4" cy="3.2" r="3.4" style="fill:var(--bc)"/>
+<circle cx="-2.4" cy="3.2" r="3.4" style="fill:var(--bc)"/>
+<circle cx="-3.8" cy="-1.2" r="3.4" style="fill:var(--bc)"/>
+<circle r="2" style="fill:var(--bd)"/></g>
+<g transform="translate(308 112)" style="opacity:clamp(0,var(--bn) - 5,1)">
+<circle cx="0" cy="-4" r="3.4" style="fill:var(--bc)"/>
+<circle cx="3.8" cy="-1.2" r="3.4" style="fill:var(--bc)"/>
+<circle cx="2.4" cy="3.2" r="3.4" style="fill:var(--bc)"/>
+<circle cx="-2.4" cy="3.2" r="3.4" style="fill:var(--bc)"/>
+<circle cx="-3.8" cy="-1.2" r="3.4" style="fill:var(--bc)"/>
+<circle r="2" style="fill:var(--bd)"/></g>
+<g transform="translate(236 96)" style="opacity:clamp(0,var(--bn) - 6,1)">
+<circle cx="0" cy="-4" r="3.4" style="fill:var(--bc)"/>
+<circle cx="3.8" cy="-1.2" r="3.4" style="fill:var(--bc)"/>
+<circle cx="2.4" cy="3.2" r="3.4" style="fill:var(--bc)"/>
+<circle cx="-2.4" cy="3.2" r="3.4" style="fill:var(--bc)"/>
+<circle cx="-3.8" cy="-1.2" r="3.4" style="fill:var(--bc)"/>
+<circle r="2" style="fill:var(--bd)"/></g>
+<g transform="translate(284 108)" style="opacity:clamp(0,var(--bn) - 7,1)">
+<circle cx="0" cy="-4" r="3.4" style="fill:var(--bc)"/>
+<circle cx="3.8" cy="-1.2" r="3.4" style="fill:var(--bc)"/>
+<circle cx="2.4" cy="3.2" r="3.4" style="fill:var(--bc)"/>
+<circle cx="-2.4" cy="3.2" r="3.4" style="fill:var(--bc)"/>
+<circle cx="-3.8" cy="-1.2" r="3.4" style="fill:var(--bc)"/>
+<circle r="2" style="fill:var(--bd)"/></g>
+<g transform="translate(262 84)" style="opacity:clamp(0,var(--bn) - 8,1)">
+<circle cx="0" cy="-4" r="3.4" style="fill:var(--bc)"/>
+<circle cx="3.8" cy="-1.2" r="3.4" style="fill:var(--bc)"/>
+<circle cx="2.4" cy="3.2" r="3.4" style="fill:var(--bc)"/>
+<circle cx="-2.4" cy="3.2" r="3.4" style="fill:var(--bc)"/>
+<circle cx="-3.8" cy="-1.2" r="3.4" style="fill:var(--bc)"/>
+<circle r="2" style="fill:var(--bd)"/></g></g>
+<g style="opacity:var(--gs)">
+<path d="M212 80C238 84 264 95 296 115M240 85C252 80 262 80 276 83M286 106C294 104 300 105 307 110" fill="none" stroke-width="3" stroke-linecap="round" style="stroke:var(--sc)"/></g>
+<path d="M206 250v-14q14-7 30-3t34-1 32 2 34-2 40 1 40-1 38 2 34-3 32 2 34-2 30 3v16Z" style="fill:var(--sc);opacity:var(--gs)"/>
+<g class="fx fx-snow" style="opacity:var(--gs)">
+<g transform="translate(227 62)">
+<g class="air snow" style="animation-duration:7.9s;animation-delay:-5.1s">
+<circle r="1.6" fill="#fff"/></g></g>
+<g transform="translate(240 62)">
+<g class="air snow" style="animation-duration:10.2s;animation-delay:-3.7s">
+<circle r="2.3" fill="#fff"/></g></g>
+<g transform="translate(258 62)">
+<g class="air snow" style="animation-duration:10s;animation-delay:-0.4s">
+<circle r="1.9" fill="#fff"/></g></g>
+<g transform="translate(283 62)">
+<g class="air snow" style="animation-duration:7.4s;animation-delay:-0.7s">
+<circle r="1.6" fill="#fff"/></g></g>
+<g transform="translate(301 62)">
+<g class="air snow" style="animation-duration:12s;animation-delay:-1.5s">
+<circle r="2.3" fill="#fff"/></g></g>
+<g transform="translate(314 62)">
+<g class="air snow" style="animation-duration:10.8s;animation-delay:-10.2s">
+<circle r="1.9" fill="#fff"/></g></g>
+<g transform="translate(339 62)">
+<g class="air snow" style="animation-duration:9.4s;animation-delay:-9.2s">
+<circle r="1.6" fill="#fff"/></g></g>
+<g transform="translate(346 62)">
+<g class="air snow" style="animation-duration:12.2s;animation-delay:-3.5s">
+<circle r="2.3" fill="#fff"/></g></g>
+<g transform="translate(366 62)">
+<g class="air snow" style="animation-duration:7.7s;animation-delay:-2.4s">
+<circle r="1.9" fill="#fff"/></g></g>
+<g transform="translate(397 62)">
+<g class="air snow" style="animation-duration:8.1s;animation-delay:-4.7s">
+<circle r="1.6" fill="#fff"/></g></g>
+<g transform="translate(412 62)">
+<g class="air snow" style="animation-duration:9.2s;animation-delay:-5.1s">
+<circle r="2.3" fill="#fff"/></g></g>
+<g transform="translate(418 62)">
+<g class="air snow" style="animation-duration:7.4s;animation-delay:-1.5s">
+<circle r="1.9" fill="#fff"/></g></g>
+<g transform="translate(448 62)">
+<g class="air snow" style="animation-duration:9.6s;animation-delay:-3s">
+<circle r="1.6" fill="#fff"/></g></g>
+<g transform="translate(464 62)">
+<g class="air snow" style="animation-duration:9.7s;animation-delay:-2.9s">
+<circle r="2.3" fill="#fff"/></g></g>
+<g transform="translate(486 62)">
+<g class="air snow" style="animation-duration:11.2s;animation-delay:-2.7s">
+<circle r="1.9" fill="#fff"/></g></g>
+<g transform="translate(499 62)">
+<g class="air snow" style="animation-duration:10.2s;animation-delay:-8.9s">
+<circle r="1.6" fill="#fff"/></g></g>
+<g transform="translate(520 62)">
+<g class="air snow" style="animation-duration:8.7s;animation-delay:-8.6s">
+<circle r="2.3" fill="#fff"/></g></g>
+<g transform="translate(526 62)">
+<g class="air snow" style="animation-duration:9.5s;animation-delay:-7.2s">
+<circle r="1.9" fill="#fff"/></g></g>
+<g transform="translate(544 62)">
+<g class="air snow" style="animation-duration:9.9s;animation-delay:-0.4s">
+<circle r="1.6" fill="#fff"/></g></g>
+<g transform="translate(572 62)">
+<g class="air snow" style="animation-duration:11.6s;animation-delay:-6.6s">
+<circle r="2.3" fill="#fff"/></g></g></g>
+<g class="fx fx-petals" style="opacity:var(--bl)">
+<g transform="translate(255 62)">
+<g class="air pet" style="animation-duration:10.9s;animation-delay:-7.6s">
+<path d="M0 0C2-4 7-4 9 0 7 3 2 3 0 0Z" style="fill:var(--bc)"/></g></g>
+<g transform="translate(300 62)">
+<g class="air pet" style="animation-duration:12.5s;animation-delay:-5.7s">
+<path d="M0 0C2-4 7-4 9 0 7 3 2 3 0 0Z" style="fill:var(--bc)"/></g></g>
+<g transform="translate(356 62)">
+<g class="air pet" style="animation-duration:14.7s;animation-delay:-7s">
+<path d="M0 0C2-4 7-4 9 0 7 3 2 3 0 0Z" style="fill:var(--bc)"/></g></g>
+<g transform="translate(403 62)">
+<g class="air pet" style="animation-duration:9.4s;animation-delay:-6.6s">
+<path d="M0 0C2-4 7-4 9 0 7 3 2 3 0 0Z" style="fill:var(--bc)"/></g></g>
+<g transform="translate(454 62)">
+<g class="air pet" style="animation-duration:15s;animation-delay:-12.3s">
+<path d="M0 0C2-4 7-4 9 0 7 3 2 3 0 0Z" style="fill:var(--bc)"/></g></g>
+<g transform="translate(497 62)">
+<g class="air pet" style="animation-duration:11.3s;animation-delay:-7.6s">
+<path d="M0 0C2-4 7-4 9 0 7 3 2 3 0 0Z" style="fill:var(--bc)"/></g></g>
+<g transform="translate(543 62)">
+<g class="air pet" style="animation-duration:11.8s;animation-delay:-2s">
+<path d="M0 0C2-4 7-4 9 0 7 3 2 3 0 0Z" style="fill:var(--bc)"/></g></g></g>
+<g class="fx fx-leaves" style="opacity:var(--al)">
+<g transform="translate(240 62)">
+<g class="air lea" style="animation-duration:8.3s;animation-delay:-6.4s">
+<path d="M0 0C3-5 10-5 14 0 10 5 3 5 0 0Z" style="fill:var(--lc)"/></g></g>
+<g transform="translate(291 62)">
+<g class="air lea" style="animation-duration:9.2s;animation-delay:-3.6s">
+<path d="M0 0C3-5 10-5 14 0 10 5 3 5 0 0Z" style="fill:var(--lc)"/></g></g>
+<g transform="translate(357 62)">
+<g class="air lea" style="animation-duration:8.4s;animation-delay:-3.8s">
+<path d="M0 0C3-5 10-5 14 0 10 5 3 5 0 0Z" style="fill:var(--lc)"/></g></g>
+<g transform="translate(401 62)">
+<g class="air lea" style="animation-duration:12.4s;animation-delay:-10.2s">
+<path d="M0 0C3-5 10-5 14 0 10 5 3 5 0 0Z" style="fill:var(--lc)"/></g></g>
+<g transform="translate(458 62)">
+<g class="air lea" style="animation-duration:9.4s;animation-delay:-3.9s">
+<path d="M0 0C3-5 10-5 14 0 10 5 3 5 0 0Z" style="fill:var(--lc)"/></g></g>
+<g transform="translate(499 62)">
+<g class="air lea" style="animation-duration:12.4s;animation-delay:-11.9s">
+<path d="M0 0C3-5 10-5 14 0 10 5 3 5 0 0Z" style="fill:var(--lc)"/></g></g>
+<g transform="translate(546 62)">
+<g class="air lea" style="animation-duration:8.9s;animation-delay:-2.1s">
+<path d="M0 0C3-5 10-5 14 0 10 5 3 5 0 0Z" style="fill:var(--lc)"/></g></g></g>
+<g class="fx fx-swifts" style="opacity:var(--sw)">
+<g transform="translate(400 104)">
+<g class="sw s1">
+<path transform="scale(1)" d="M-13-4C-7-7-3-4 0 0 3-4 7-7 13-4 7-3 3 0 0 5-3 0-7-3-13-4Z" fill="#2B3E4A"/></g></g>
+<g transform="translate(424 118)">
+<g class="sw s2">
+<path transform="scale(0.75)" d="M-13-4C-7-7-3-4 0 0 3-4 7-7 13-4 7-3 3 0 0 5-3 0-7-3-13-4Z" fill="#2B3E4A"/></g></g>
+<g transform="translate(380 122)">
+<g class="sw s3">
+<path transform="scale(0.6)" d="M-13-4C-7-7-3-4 0 0 3-4 7-7 13-4 7-3 3 0 0 5-3 0-7-3-13-4Z" fill="#2B3E4A"/></g></g></g>
+<g class="fx fx-fireflies" style="opacity:var(--ff)">
+<circle class="gl" style="animation-delay:-0s" cx="232" cy="206" r="1.8" fill="#FFE27A"/>
+<circle class="gl" style="animation-delay:-1.1s" cx="306" cy="222" r="1.8" fill="#FFE27A"/>
+<circle class="gl" style="animation-delay:-2.2s" cx="331" cy="196" r="1.8" fill="#FFE27A"/>
+<circle class="gl" style="animation-delay:-3.3s" cx="464" cy="188" r="1.8" fill="#FFE27A"/>
+<circle class="gl" style="animation-delay:-4.4s" cx="496" cy="221" r="1.8" fill="#FFE27A"/>
+<circle class="gl" style="animation-delay:-5.5s" cx="562" cy="198" r="1.8" fill="#FFE27A"/>
+<circle class="gl" style="animation-delay:-6.6s" cx="576" cy="224" r="1.8" fill="#FFE27A"/></g></g>
+<g>
+<path d="M206 66h388v182H206ZM216 76v164h100V76ZM324 76v164h152V76ZM484 76v164h100V76Z" fill-rule="evenodd" style="fill:color-mix(in srgb,#EFE6DA var(--bi),#000)"/>
+<path d="M216 76h100v5H216ZM324 76h152v5H324ZM484 76h100v5H484ZM216 76h4v164h-4ZM324 76h4v164h-4ZM484 76h4v164h-4Z" opacity=".15" style="fill:color-mix(in srgb,#000 var(--bi),#000)"/>
+<path d="M194 240h412v10H194Z" style="fill:color-mix(in srgb,#FBF4EA var(--bi),#000)"/>
+<path d="M198 250h404v4H198Z" opacity=".14" style="fill:color-mix(in srgb,#000 var(--bi),#000)"/>
+<path d="M36 164h134v8H36Z" style="fill:color-mix(in srgb,#8E5638 var(--bi),#000)"/>
+<path d="M36 172h134v3H36Z" opacity=".15" style="fill:color-mix(in srgb,#000 var(--bi),#000)"/>
+<path d="M52 120h13v44h-13Z" style="fill:color-mix(in srgb,#C97650 var(--bi),#000)"/>
+<path d="M52 126h13v3h-13Z" opacity=".16" style="fill:color-mix(in srgb,#000 var(--bi),#000)"/>
+<path d="M66 127h10v37h-10Z" style="fill:color-mix(in srgb,#D9A648 var(--bi),#000)"/>
+<path d="M66 133h10v3h-10Z" opacity=".16" style="fill:color-mix(in srgb,#000 var(--bi),#000)"/>
+<path d="M77 116h14v48h-14Z" style="fill:color-mix(in srgb,#EADFD3 var(--bi),#000)"/>
+<path d="M77 122h14v3h-14Z" opacity=".16" style="fill:color-mix(in srgb,#000 var(--bi),#000)"/>
+<path d="M92 124h11v40h-11Z" style="fill:color-mix(in srgb,#A44E36 var(--bi),#000)"/>
+<path d="M92 130h11v3h-11Z" opacity=".16" style="fill:color-mix(in srgb,#000 var(--bi),#000)"/>
+<path d="M124 140h26l-3 24h-20Z" style="fill:color-mix(in srgb,#EFE6DA var(--bi),#000)"/>
+<path d="M137 142c-9-10-9-24 0-34 9 10 9 24 0 34ZM135 142c-14-2-20-12-20-22 12 0 20 10 20 22ZM139 142c14-2 20-12 20-22-12 0-20 10-20 22Z" style="fill:color-mix(in srgb,#5F9A74 var(--bi),#000)"/>
+<g transform="translate(137 112) scale(0.85)">
+<path transform="rotate(0)" d="M0 0C-5-4-4-10 0-11 4-10 5-4 0 0Z" style="fill:color-mix(in srgb,var(--fp) var(--bi),#000)"/>
+<path transform="rotate(45)" d="M0 0C-5-4-4-10 0-11 4-10 5-4 0 0Z" style="fill:color-mix(in srgb,var(--fp) var(--bi),#000)"/>
+<path transform="rotate(90)" d="M0 0C-5-4-4-10 0-11 4-10 5-4 0 0Z" style="fill:color-mix(in srgb,var(--fp) var(--bi),#000)"/>
+<path transform="rotate(135)" d="M0 0C-5-4-4-10 0-11 4-10 5-4 0 0Z" style="fill:color-mix(in srgb,var(--fp) var(--bi),#000)"/>
+<path transform="rotate(180)" d="M0 0C-5-4-4-10 0-11 4-10 5-4 0 0Z" style="fill:color-mix(in srgb,var(--fp) var(--bi),#000)"/>
+<path transform="rotate(225)" d="M0 0C-5-4-4-10 0-11 4-10 5-4 0 0Z" style="fill:color-mix(in srgb,var(--fp) var(--bi),#000)"/>
+<path transform="rotate(270)" d="M0 0C-5-4-4-10 0-11 4-10 5-4 0 0Z" style="fill:color-mix(in srgb,var(--fp) var(--bi),#000)"/>
+<path transform="rotate(315)" d="M0 0C-5-4-4-10 0-11 4-10 5-4 0 0Z" style="fill:color-mix(in srgb,var(--fp) var(--bi),#000)"/>
+<circle r="3.6" style="fill:color-mix(in srgb,var(--fc) var(--bi),#000)"/></g>
+<g transform="translate(121 124) scale(0.7)">
+<path transform="rotate(0)" d="M0 0C-5-4-4-10 0-11 4-10 5-4 0 0Z" style="fill:color-mix(in srgb,var(--fp) var(--bi),#000)"/>
+<path transform="rotate(45)" d="M0 0C-5-4-4-10 0-11 4-10 5-4 0 0Z" style="fill:color-mix(in srgb,var(--fp) var(--bi),#000)"/>
+<path transform="rotate(90)" d="M0 0C-5-4-4-10 0-11 4-10 5-4 0 0Z" style="fill:color-mix(in srgb,var(--fp) var(--bi),#000)"/>
+<path transform="rotate(135)" d="M0 0C-5-4-4-10 0-11 4-10 5-4 0 0Z" style="fill:color-mix(in srgb,var(--fp) var(--bi),#000)"/>
+<path transform="rotate(180)" d="M0 0C-5-4-4-10 0-11 4-10 5-4 0 0Z" style="fill:color-mix(in srgb,var(--fp) var(--bi),#000)"/>
+<path transform="rotate(225)" d="M0 0C-5-4-4-10 0-11 4-10 5-4 0 0Z" style="fill:color-mix(in srgb,var(--fp) var(--bi),#000)"/>
+<path transform="rotate(270)" d="M0 0C-5-4-4-10 0-11 4-10 5-4 0 0Z" style="fill:color-mix(in srgb,var(--fp) var(--bi),#000)"/>
+<path transform="rotate(315)" d="M0 0C-5-4-4-10 0-11 4-10 5-4 0 0Z" style="fill:color-mix(in srgb,var(--fp) var(--bi),#000)"/>
+<circle r="3.6" style="fill:color-mix(in srgb,var(--fc) var(--bi),#000)"/></g>
+<g transform="translate(153 125) scale(0.7)">
+<path transform="rotate(0)" d="M0 0C-5-4-4-10 0-11 4-10 5-4 0 0Z" style="fill:color-mix(in srgb,var(--fp) var(--bi),#000)"/>
+<path transform="rotate(45)" d="M0 0C-5-4-4-10 0-11 4-10 5-4 0 0Z" style="fill:color-mix(in srgb,var(--fp) var(--bi),#000)"/>
+<path transform="rotate(90)" d="M0 0C-5-4-4-10 0-11 4-10 5-4 0 0Z" style="fill:color-mix(in srgb,var(--fp) var(--bi),#000)"/>
+<path transform="rotate(135)" d="M0 0C-5-4-4-10 0-11 4-10 5-4 0 0Z" style="fill:color-mix(in srgb,var(--fp) var(--bi),#000)"/>
+<path transform="rotate(180)" d="M0 0C-5-4-4-10 0-11 4-10 5-4 0 0Z" style="fill:color-mix(in srgb,var(--fp) var(--bi),#000)"/>
+<path transform="rotate(225)" d="M0 0C-5-4-4-10 0-11 4-10 5-4 0 0Z" style="fill:color-mix(in srgb,var(--fp) var(--bi),#000)"/>
+<path transform="rotate(270)" d="M0 0C-5-4-4-10 0-11 4-10 5-4 0 0Z" style="fill:color-mix(in srgb,var(--fp) var(--bi),#000)"/>
+<path transform="rotate(315)" d="M0 0C-5-4-4-10 0-11 4-10 5-4 0 0Z" style="fill:color-mix(in srgb,var(--fp) var(--bi),#000)"/>
+<circle r="3.6" style="fill:color-mix(in srgb,var(--fc) var(--bi),#000)"/></g>
+<path d="M644 106h106v70H644Z" opacity=".12" style="fill:color-mix(in srgb,#000 var(--bi),#000)"/>
+<path d="M642 102h106v70H642Z" style="fill:color-mix(in srgb,#8E5638 var(--bi),#000)"/>
+<path d="M648 108h94v58h-94Z" style="fill:color-mix(in srgb,#F3E3C8 var(--bi),#000)"/>
+<circle cx="718" cy="126" r="8" style="fill:color-mix(in srgb,#E9925A var(--bi),#000)"/>
+<path d="M648 166v-16l24-20 18 15 14-10 38 24v7Z" style="fill:color-mix(in srgb,var(--pi) var(--bi),#000)"/></g>
+<path d="M0 262h800v14H0Z" style="fill:var(--d1)"/>
+<path d="M0 262h800v2.5H0Z" fill="#fff" opacity=".2"/>
+<ellipse cx="264" cy="266" rx="26" ry="2.5" fill="#000" opacity=".22"/>
+<ellipse cx="400" cy="265.5" rx="68" ry="2.5" fill="#000" opacity=".22"/>
+<ellipse cx="534" cy="266" rx="24" ry="2.5" fill="#000" opacity=".22"/>
+<path d="M0 276h800v224H0Z" style="fill:var(--h3)"/>
+<path d="M0 276h800v6H0Z" fill="#000" opacity=".2"/>
+<g>
+<g transform="translate(-14 0)">
+<path d="M260 264c0-8 36-8 36 0Z" style="fill:color-mix(in srgb,#33201A var(--bi),#000)"/>
+<path d="M278 259 258 220l28-30" fill="none" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" style="stroke:color-mix(in srgb,#33201A var(--bi),#000)"/>
+<circle cx="258" cy="220" r="3.5" style="fill:color-mix(in srgb,#D9A648 var(--bi),#000)"/>
+<path d="M276 186c4-12 19-15 28-7l6 20-31 6Z" style="fill:color-mix(in srgb,#D9A648 var(--bi),#000)"/>
+<path d="M276 186c4-12 19-15 28-7l1.5 5c-9-5-21-2-28 8Z" opacity=".22" style="fill:color-mix(in srgb,#fff var(--bi),#000)"/></g>
+<path d="M351 184h98a5 5 0 0 1 5 5v68H346v-68a5 5 0 0 1 5-5Z" style="fill:color-mix(in srgb,#C3CAD0 var(--bi),#000)"/>
+<path d="M351.5 186h97a3.5 3.5 0 0 1 3.5 3.5V255H348v-65.5a3.5 3.5 0 0 1 3.5-3.5Z" style="fill:color-mix(in srgb,#1B2229 var(--bi),#000)"/>
+<rect x="351" y="189" width="98" height="61" rx="1.5" style="fill:color-mix(in srgb,#22303C var(--bi),#000)"/>
+<!--screen-->
+<path d="M338 257h124v3a4 4 0 0 1-4 4H342a4 4 0 0 1-4-4Z" style="fill:color-mix(in srgb,#D5DADE var(--bi),#000)"/>
+<path d="M338 260.5h124a4 4 0 0 1-4 3.5H342a4 4 0 0 1-4-3.5Z" style="fill:color-mix(in srgb,#9BA4AB var(--bi),#000)"/>
+<path d="M388 257h24a3 3 0 0 1-3 2.2h-18a3 3 0 0 1-3-2.2Z" style="fill:color-mix(in srgb,#9BA4AB var(--bi),#000)"/>
+<g transform="translate(17 0)">
+<path transform="translate(517 236) rotate(-46) scale(1)" d="M0 0C-9-10-9-26 0-38 9-26 9-10 0 0Z" style="fill:color-mix(in srgb,#3F7355 var(--bi),#000)"/>
+<path transform="translate(517 236) rotate(46) scale(1)" d="M0 0C-9-10-9-26 0-38 9-26 9-10 0 0Z" style="fill:color-mix(in srgb,#5F9A74 var(--bi),#000)"/>
+<path transform="translate(517 236) rotate(0) scale(1.25)" d="M0 0C-9-10-9-26 0-38 9-26 9-10 0 0Z" style="fill:color-mix(in srgb,#6FAE84 var(--bi),#000)"/>
+<path d="M517 234v-34M515 234l-17-17M519 234l17-17" stroke-width="1.5" fill="none" stroke-linecap="round" opacity=".7" style="stroke:color-mix(in srgb,#2F5C44 var(--bi),#000)"/>
+<g transform="translate(517 194) scale(0.95)">
+<path transform="rotate(0)" d="M0 0C-5-4-4-10 0-11 4-10 5-4 0 0Z" style="fill:color-mix(in srgb,var(--fp) var(--bi),#000)"/>
+<path transform="rotate(45)" d="M0 0C-5-4-4-10 0-11 4-10 5-4 0 0Z" style="fill:color-mix(in srgb,var(--fp) var(--bi),#000)"/>
+<path transform="rotate(90)" d="M0 0C-5-4-4-10 0-11 4-10 5-4 0 0Z" style="fill:color-mix(in srgb,var(--fp) var(--bi),#000)"/>
+<path transform="rotate(135)" d="M0 0C-5-4-4-10 0-11 4-10 5-4 0 0Z" style="fill:color-mix(in srgb,var(--fp) var(--bi),#000)"/>
+<path transform="rotate(180)" d="M0 0C-5-4-4-10 0-11 4-10 5-4 0 0Z" style="fill:color-mix(in srgb,var(--fp) var(--bi),#000)"/>
+<path transform="rotate(225)" d="M0 0C-5-4-4-10 0-11 4-10 5-4 0 0Z" style="fill:color-mix(in srgb,var(--fp) var(--bi),#000)"/>
+<path transform="rotate(270)" d="M0 0C-5-4-4-10 0-11 4-10 5-4 0 0Z" style="fill:color-mix(in srgb,var(--fp) var(--bi),#000)"/>
+<path transform="rotate(315)" d="M0 0C-5-4-4-10 0-11 4-10 5-4 0 0Z" style="fill:color-mix(in srgb,var(--fp) var(--bi),#000)"/>
+<circle r="3.6" style="fill:color-mix(in srgb,var(--fc) var(--bi),#000)"/></g>
+<g transform="translate(500 211) scale(0.8)">
+<path transform="rotate(0)" d="M0 0C-5-4-4-10 0-11 4-10 5-4 0 0Z" style="fill:color-mix(in srgb,var(--fp) var(--bi),#000)"/>
+<path transform="rotate(45)" d="M0 0C-5-4-4-10 0-11 4-10 5-4 0 0Z" style="fill:color-mix(in srgb,var(--fp) var(--bi),#000)"/>
+<path transform="rotate(90)" d="M0 0C-5-4-4-10 0-11 4-10 5-4 0 0Z" style="fill:color-mix(in srgb,var(--fp) var(--bi),#000)"/>
+<path transform="rotate(135)" d="M0 0C-5-4-4-10 0-11 4-10 5-4 0 0Z" style="fill:color-mix(in srgb,var(--fp) var(--bi),#000)"/>
+<path transform="rotate(180)" d="M0 0C-5-4-4-10 0-11 4-10 5-4 0 0Z" style="fill:color-mix(in srgb,var(--fp) var(--bi),#000)"/>
+<path transform="rotate(225)" d="M0 0C-5-4-4-10 0-11 4-10 5-4 0 0Z" style="fill:color-mix(in srgb,var(--fp) var(--bi),#000)"/>
+<path transform="rotate(270)" d="M0 0C-5-4-4-10 0-11 4-10 5-4 0 0Z" style="fill:color-mix(in srgb,var(--fp) var(--bi),#000)"/>
+<path transform="rotate(315)" d="M0 0C-5-4-4-10 0-11 4-10 5-4 0 0Z" style="fill:color-mix(in srgb,var(--fp) var(--bi),#000)"/>
+<circle r="3.6" style="fill:color-mix(in srgb,var(--fc) var(--bi),#000)"/></g>
+<g transform="translate(535 212) scale(0.8)">
+<path transform="rotate(0)" d="M0 0C-5-4-4-10 0-11 4-10 5-4 0 0Z" style="fill:color-mix(in srgb,var(--fp) var(--bi),#000)"/>
+<path transform="rotate(45)" d="M0 0C-5-4-4-10 0-11 4-10 5-4 0 0Z" style="fill:color-mix(in srgb,var(--fp) var(--bi),#000)"/>
+<path transform="rotate(90)" d="M0 0C-5-4-4-10 0-11 4-10 5-4 0 0Z" style="fill:color-mix(in srgb,var(--fp) var(--bi),#000)"/>
+<path transform="rotate(135)" d="M0 0C-5-4-4-10 0-11 4-10 5-4 0 0Z" style="fill:color-mix(in srgb,var(--fp) var(--bi),#000)"/>
+<path transform="rotate(180)" d="M0 0C-5-4-4-10 0-11 4-10 5-4 0 0Z" style="fill:color-mix(in srgb,var(--fp) var(--bi),#000)"/>
+<path transform="rotate(225)" d="M0 0C-5-4-4-10 0-11 4-10 5-4 0 0Z" style="fill:color-mix(in srgb,var(--fp) var(--bi),#000)"/>
+<path transform="rotate(270)" d="M0 0C-5-4-4-10 0-11 4-10 5-4 0 0Z" style="fill:color-mix(in srgb,var(--fp) var(--bi),#000)"/>
+<path transform="rotate(315)" d="M0 0C-5-4-4-10 0-11 4-10 5-4 0 0Z" style="fill:color-mix(in srgb,var(--fp) var(--bi),#000)"/>
+<circle r="3.6" style="fill:color-mix(in srgb,var(--fc) var(--bi),#000)"/></g>
+<path d="M501 238h32l-4 26h-24Z" style="fill:color-mix(in srgb,#C97650 var(--bi),#000)"/>
+<path d="M523 238h10l-4 26h-8Z" opacity=".14" style="fill:color-mix(in srgb,#000 var(--bi),#000)"/>
+<path d="M498 234h38v7h-38Z" style="fill:color-mix(in srgb,#A85C3A var(--bi),#000)"/></g></g>
+<g transform="translate(-14 0)">
+<g style="opacity:var(--lp)">
+<circle cx="292" cy="204" r="46" fill="#FFDF9E" opacity=".12"/>
+<path d="M279 205 310 199 326 263H250Z" fill="#FFDF9E" opacity=".2"/>
+<path d="M279 205c8 5 26 2 31-6Z" fill="#FFF1C9"/></g></g></svg>
