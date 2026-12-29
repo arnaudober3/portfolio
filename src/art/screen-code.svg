@@ -1,0 +1,9 @@
+<g class="code">
+<rect x="357" y="194" width="20" height="4" rx="2" style="fill:color-mix(in srgb,#E9925A var(--bi),#000)"/>
+<rect x="381" y="194" width="30" height="4" rx="2" style="fill:color-mix(in srgb,#DCE4E8 var(--bi),#000)"/>
+<rect x="365" y="204" width="38" height="4" rx="2" style="fill:color-mix(in srgb,#8FC7B4 var(--bi),#000)"/>
+<rect x="407" y="204" width="18" height="4" rx="2" style="fill:color-mix(in srgb,#DCE4E8 var(--bi),#000)"/>
+<rect x="365" y="214" width="26" height="4" rx="2" style="fill:color-mix(in srgb,#A9C6F0 var(--bi),#000)"/>
+<rect x="365" y="224" width="44" height="4" rx="2" style="fill:color-mix(in srgb,#DCE4E8 var(--bi),#000)"/>
+<rect x="357" y="234" width="14" height="4" rx="2" style="fill:color-mix(in srgb,#E9925A var(--bi),#000)"/>
+<rect class="car" x="374" y="233.5" width="2.5" height="5" style="fill:color-mix(in srgb,#fff var(--bi),#000)"/></g>

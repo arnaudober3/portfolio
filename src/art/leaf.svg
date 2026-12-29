@@ -1,0 +1,79 @@
+<svg class="sc" aria-hidden="true" viewBox="0 0 400 240" preserveAspectRatio="xMaxYMax slice">
+<rect width="400" height="240" style="fill:var(--k1)"/>
+<g style="opacity:var(--kn)">
+<circle cx="36" cy="30" r="1.6" fill="#fff"/>
+<circle cx="86" cy="62" r="1.3" fill="#fff"/>
+<circle cx="128" cy="24" r="1.4" fill="#fff"/>
+<circle cx="196" cy="40" r="1.6" fill="#fff"/>
+<circle cx="236" cy="18" r="1.3" fill="#fff"/>
+<circle cx="262" cy="56" r="1.4" fill="#fff"/>
+<circle cx="372" cy="30" r="1.6" fill="#fff"/>
+<circle cx="20" cy="74" r="1.2" fill="#fff"/></g>
+<path d="M0 100C90 76 260 88 400 68v90H0Z" style="fill:var(--k2)"/>
+<g transform="translate(112 56) scale(1)" style="opacity:var(--kn)">
+<circle r="30" fill="#FFF3DD" opacity=".14"/>
+<circle r="17" fill="#FBF0DC"/>
+<circle cx="-5" cy="-4" r="4" fill="#E3D2BC"/>
+<circle cx="6" cy="5" r="3" fill="#E3D2BC"/>
+<circle cx="4" cy="-8" r="1.8" fill="#E3D2BC"/></g>
+<g style="transform:translateY(var(--csy))">
+<circle cx="150" cy="96" r="52" fill="#F9D196" opacity=".35"/>
+<circle cx="150" cy="96" r="38" fill="#F9D196" opacity=".7"/>
+<circle cx="150" cy="96" r="25" style="fill:var(--k3)"/></g>
+<g class="c4">
+<g transform="translate(-18 72) scale(0.8)">
+<path d="M8 44C-3 44-4 30 8 28 8 14 26 8 36 16 42-2 72-4 78 14 92 8 106 18 104 29 118 28 120 44 108 44Z" style="fill:var(--k4)"/>
+<path d="M8 44C0 44-1 35 8 34 22 31 30 37 41 35 54 29 64 37 77 35 90 31 101 36 113 38 114 41 112 44 108 44Z" style="fill:var(--k5)"/></g></g>
+<g class="c3">
+<g transform="translate(182 60) scale(0.66)">
+<path d="M8 44C-3 44-4 30 8 28 8 14 26 8 36 16 42-2 72-4 78 14 92 8 106 18 104 29 118 28 120 44 108 44Z" style="fill:var(--k4)"/>
+<path d="M8 44C0 44-1 35 8 34 22 31 30 37 41 35 54 29 64 37 77 35 90 31 101 36 113 38 114 41 112 44 108 44Z" style="fill:var(--k5)"/></g></g>
+<g>
+<path d="M0 134 44 116l50 14 60-20 70 22 60-18 116 12v40H0Z" style="fill:color-mix(in srgb,#EBA062 var(--kb),#000)"/>
+<path d="M0 146C80 112 180 140 250 142S350 118 400 128v70H0Z" style="fill:color-mix(in srgb,#DE8747 var(--kb),#000)"/>
+<path transform="translate(28 134) scale(0.7)" d="M0-44 11-24H6L15-10H8L18 4H3V10H-3V4H-18L-8-10H-15L-6-24H-11Z" style="fill:color-mix(in srgb,#C97036 var(--kb),#000)"/>
+<path transform="translate(48 132) scale(0.95)" d="M0-44 11-24H6L15-10H8L18 4H3V10H-3V4H-18L-8-10H-15L-6-24H-11Z" style="fill:color-mix(in srgb,#C97036 var(--kb),#000)"/>
+<path transform="translate(70 134) scale(0.6)" d="M0-44 11-24H6L15-10H8L18 4H3V10H-3V4H-18L-8-10H-15L-6-24H-11Z" style="fill:color-mix(in srgb,#C97036 var(--kb),#000)"/>
+<path transform="translate(212 140) scale(0.55)" d="M0-44 11-24H6L15-10H8L18 4H3V10H-3V4H-18L-8-10H-15L-6-24H-11Z" style="fill:color-mix(in srgb,#C97036 var(--kb),#000)"/>
+<path transform="translate(228 140) scale(0.8)" d="M0-44 11-24H6L15-10H8L18 4H3V10H-3V4H-18L-8-10H-15L-6-24H-11Z" style="fill:color-mix(in srgb,#C97036 var(--kb),#000)"/>
+<path d="M0 166C110 142 220 158 400 152v40H0Z" style="fill:color-mix(in srgb,#C9632F var(--kb),#000)"/>
+<path d="M0 188C90 164 230 170 400 184v56H0Z" style="fill:color-mix(in srgb,#8A3820 var(--kb),#000)"/>
+<path d="M0 204C100 184 250 190 400 202M0 222C120 206 260 208 400 220" fill="none" stroke-width="3" style="stroke:color-mix(in srgb,#9E472A var(--kb),#000)"/>
+<path d="M250 196c30-10 80-10 122 2-34 12-92 12-122-2Z" opacity=".55" style="fill:color-mix(in srgb,#5E2313 var(--kb),#000)"/>
+<g transform="translate(306 187) scale(1)">
+<path d="M-6 0C-3-22-4-40-7-58H7C4-40 5-20 10 0Z" style="fill:color-mix(in srgb,#4A2A1D var(--kb),#000)"/>
+<path d="M-3-34-24-58M3-40 24-62M0-50 2-78" stroke-width="5" stroke-linecap="round" style="stroke:color-mix(in srgb,#4A2A1D var(--kb),#000)"/>
+<path d="M3-52C2-34 4-18 10 0H4Z" opacity=".18" style="fill:color-mix(in srgb,#000 var(--kb),#000)"/>
+<g transform="translate(0 -84)">
+<g class="sway2">
+<path d="M-46 18C-64 14-66-10-50-18C-54-40-30-54-14-46C-6-64 24-64 30-46C50-48 62-28 52-12C66 0 58 22 40 20C30 34 6 32 0 24C-12 34-36 32-46 18Z" style="fill:color-mix(in srgb,#9C3D1C var(--kb),#000)"/>
+<path d="M-40 6C-52-6-46-22-34-22C-36-40-16-48-6-38C4-54 28-48 28-34C42-34 46-18 36-10C26 4 8-2 0 4C-12 14-30 14-40 6Z" style="fill:color-mix(in srgb,#C4541F var(--kb),#000)"/>
+<path d="M-30-16C-32-30-18-38-8-32C-2-42 16-42 18-30C28-28 28-18 20-16C6-12-18-8-30-16Z" style="fill:color-mix(in srgb,#E07A32 var(--kb),#000)"/>
+<path d="M-38 2q4-6 9-3q-3 6-9 3Z" style="fill:color-mix(in srgb,#F0A04C var(--kb),#000)"/>
+<path d="M-20 14q4-6 9-3q-3 6-9 3Z" style="fill:color-mix(in srgb,#F0A04C var(--kb),#000)"/>
+<path d="M10 12q4-6 9-3q-3 6-9 3Z" style="fill:color-mix(in srgb,#F0A04C var(--kb),#000)"/>
+<path d="M30 4q4-6 9-3q-3 6-9 3Z" style="fill:color-mix(in srgb,#F0A04C var(--kb),#000)"/>
+<path d="M40 -14q4-6 9-3q-3 6-9 3Z" style="fill:color-mix(in srgb,#F0A04C var(--kb),#000)"/>
+<path d="M-46 -8q4-6 9-3q-3 6-9 3Z" style="fill:color-mix(in srgb,#F0A04C var(--kb),#000)"/>
+<path d="M22 -6q4-6 9-3q-3 6-9 3Z" style="fill:color-mix(in srgb,#F0A04C var(--kb),#000)"/></g></g></g>
+<path d="M262 188c10-14 24-11 32-16 12 5 24 0 30 7 14-2 20 3 24 10Z" style="fill:color-mix(in srgb,#D9682A var(--kb),#000)"/>
+<path d="M280 187c8-9 18-7 25-11 9 5 17 3 24 11Z" style="fill:color-mix(in srgb,#F0A04C var(--kb),#000)"/>
+<g transform="translate(18 186) rotate(-30 17 15) scale(0.95)">
+<path d="M3 25C3 10 14 2 32 3c0 16-9 25-24 22Z" style="fill:color-mix(in srgb,#F08A2C var(--kb),#000)"/>
+<path d="M1 28 23 11" stroke-width="1.8" stroke-linecap="round" style="stroke:color-mix(in srgb,#6E2D12 var(--kb),#000)"/></g>
+<g transform="translate(66 200) rotate(18 17 15) scale(0.9)">
+<path d="M3 25C3 10 14 2 32 3c0 16-9 25-24 22Z" style="fill:color-mix(in srgb,#F6B23C var(--kb),#000)"/>
+<path d="M1 28 23 11" stroke-width="1.8" stroke-linecap="round" style="stroke:color-mix(in srgb,#6E2D12 var(--kb),#000)"/></g>
+<g transform="translate(112 182) rotate(70 17 15) scale(0.8)">
+<path d="M3 25C3 10 14 2 32 3c0 16-9 25-24 22Z" style="fill:color-mix(in srgb,#DE6A22 var(--kb),#000)"/>
+<path d="M1 28 23 11" stroke-width="1.8" stroke-linecap="round" style="stroke:color-mix(in srgb,#6E2D12 var(--kb),#000)"/></g>
+<g transform="translate(158 202) rotate(-8 17 15) scale(0.95)">
+<path d="M3 25C3 10 14 2 32 3c0 16-9 25-24 22Z" style="fill:color-mix(in srgb,#F08A2C var(--kb),#000)"/>
+<path d="M1 28 23 11" stroke-width="1.8" stroke-linecap="round" style="stroke:color-mix(in srgb,#6E2D12 var(--kb),#000)"/></g>
+<g transform="translate(214 188) rotate(44 17 15) scale(0.85)">
+<path d="M3 25C3 10 14 2 32 3c0 16-9 25-24 22Z" style="fill:color-mix(in srgb,#F6B23C var(--kb),#000)"/>
+<path d="M1 28 23 11" stroke-width="1.8" stroke-linecap="round" style="stroke:color-mix(in srgb,#6E2D12 var(--kb),#000)"/></g>
+<g transform="translate(352 200) rotate(12 17 15) scale(0.9)">
+<path d="M3 25C3 10 14 2 32 3c0 16-9 25-24 22Z" style="fill:color-mix(in srgb,#DE6A22 var(--kb),#000)"/>
+<path d="M1 28 23 11" stroke-width="1.8" stroke-linecap="round" style="stroke:color-mix(in srgb,#6E2D12 var(--kb),#000)"/></g>
+<path class="drift" d="M236 92c1-9 8-13 17-12 0 9-6 15-17 12Z" style="fill:color-mix(in srgb,#F6B23C var(--kb),#000)"/></g></svg>

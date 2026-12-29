@@ -1,0 +1,32 @@
+<svg class="sc" aria-hidden="true" viewBox="0 0 400 240" preserveAspectRatio="xMidYMid slice">
+<g>
+<rect width="400" height="240" style="fill:color-mix(in srgb,#EBCFA3 var(--ks),#000)"/>
+<circle cx="200" cy="126" r="92" style="fill:color-mix(in srgb,#F5E0BC var(--ks),#000)"/>
+<path d="M400 20 236 92v70l164 38Z" opacity=".5" style="fill:color-mix(in srgb,#FFF3DD var(--ks),#000)"/>
+<path d="M0 188h400v52H0Z" style="fill:color-mix(in srgb,#C9985F var(--ks),#000)"/>
+<path d="M0 188h400v4H0Z" style="fill:color-mix(in srgb,#E6BE86 var(--ks),#000)"/>
+<ellipse cx="200" cy="193" rx="62" ry="4.5" opacity="0.28" style="fill:color-mix(in srgb,#000 var(--ks),#000)"/>
+<g transform="translate(48 14) scale(.76)">
+<path d="M136 212h128v18H136a9 9 0 0 1 0-18Z" style="fill:color-mix(in srgb,#2F5F57 var(--ks),#000)"/>
+<path d="M140 216h124v10H140a5 5 0 0 1 0-10Z" style="fill:color-mix(in srgb,#FFF3DD var(--ks),#000)"/>
+<path d="M142 221h122" stroke-width="1.5" style="stroke:color-mix(in srgb,#E2CBA3 var(--ks),#000)"/>
+<path d="M144 194h116a9 9 0 0 1 0 18H144Z" style="fill:color-mix(in srgb,#D9A648 var(--ks),#000)"/>
+<path d="M144 198h112a5 5 0 0 1 0 10H144Z" style="fill:color-mix(in srgb,#FFF8EA var(--ks),#000)"/>
+<path d="M144 203h112" stroke-width="1.5" style="stroke:color-mix(in srgb,#E2CBA3 var(--ks),#000)"/>
+<path d="M152 104h104v90H160a8 8 0 0 1-8-8Z" style="fill:color-mix(in srgb,#8C3B22 var(--ks),#000)"/>
+<path d="M160 180h96v10h-96a5 5 0 0 1 0-10Z" style="fill:color-mix(in srgb,#FFF8EA var(--ks),#000)"/>
+<path d="M160 185h96" stroke-width="1.5" style="stroke:color-mix(in srgb,#E2CBA3 var(--ks),#000)"/>
+<path d="M152 96h104v84h-96a8 8 0 0 0-8 5Z" style="fill:color-mix(in srgb,#B0502F var(--ks),#000)"/>
+<path d="M152 96h12v84h-4a8 8 0 0 0-8 5Z" style="fill:color-mix(in srgb,#96401F var(--ks),#000)"/>
+<path d="M172 121h76v52h-76Z" fill="none" stroke-width="2" style="stroke:color-mix(in srgb,#D98B5F var(--ks),#000)"/>
+<path d="M158 122v14M158 142v26" stroke-width="2.5" stroke-linecap="round" style="stroke:color-mix(in srgb,#E9B95F var(--ks),#000)"/>
+<path d="M256 96v84h-30Z" opacity=".1" style="fill:color-mix(in srgb,#000 var(--ks),#000)"/>
+<circle cx="210" cy="146" r="20" style="fill:color-mix(in srgb,#FFF3DD var(--ks),#000)"/>
+<path d="M204 135.5 220 146l-16 10.5Z" style="fill:color-mix(in srgb,#B0502F var(--ks),#000)"/>
+<path d="M152 96h104v18H152Z" style="fill:color-mix(in srgb,#33201A var(--ks),#000)"/>
+<path d="m164 96 9 18h14l-9-18ZM192 96l9 18h14l-9-18ZM220 96l9 18h14l-9-18Z" style="fill:color-mix(in srgb,#FFF8EA var(--ks),#000)"/>
+<g class="arm">
+<path d="M152 76h104v18H152Z" style="fill:color-mix(in srgb,#33201A var(--ks),#000)"/>
+<path d="m164 94 9-18h14l-9 18ZM192 94l9-18h14l-9 18ZM220 94l9-18h14l-9 18Z" style="fill:color-mix(in srgb,#FFF8EA var(--ks),#000)"/></g>
+<circle cx="157" cy="95" r="4.5" style="fill:color-mix(in srgb,#D9A648 var(--ks),#000)"/>
+<path d="M232 180h12v24l-6-6-6 6Z" style="fill:color-mix(in srgb,#D9A648 var(--ks),#000)"/></g></g></svg>

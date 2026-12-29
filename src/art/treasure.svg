@@ -1,0 +1,73 @@
+<svg class="sc" aria-hidden="true" viewBox="0 0 400 240" preserveAspectRatio="xMidYMax slice">
+<g>
+<rect width="400" height="240" style="fill:color-mix(in srgb,#2D62BB var(--kw),#000)"/>
+<path d="M0 0h400v204H0Z" style="fill:color-mix(in srgb,#2D62BB var(--kw),#000)"/>
+<circle cx="186" cy="92" r="104" style="fill:color-mix(in srgb,#3D76D2 var(--kw),#000)"/>
+<path d="M0 204h400v36H0Z" style="fill:color-mix(in srgb,#133570 var(--kw),#000)"/>
+<path d="M0 200h400v5H0Z" style="fill:color-mix(in srgb,#B3D2FE var(--kw),#000)"/>
+<path d="M24 224c70-13 270-13 350 0-80 12-280 12-350 0Z" style="fill:color-mix(in srgb,#214E9B var(--kw),#000)"/>
+<path d="M50 224c60-8 230-8 298 0-68 8-238 8-298 0Z" fill="none" stroke-width="2" style="stroke:color-mix(in srgb,#3D76D2 var(--kw),#000)"/></g>
+<g style="opacity:var(--kl)">
+<circle cx="186" cy="84" r="96" fill="#5C8DDC" opacity=".5"/>
+<circle cx="186" cy="84" r="58" fill="#A9C6F0" opacity=".42"/>
+<path d="M158 94h56l72 130H60Z" fill="#A9C6F0" opacity=".22"/></g>
+<path d="M186 88v130" stroke="#16305F" stroke-width="4.5"/>
+<path d="M168 221a18 6 0 0 1 36 0Z" fill="#16305F"/>
+<path d="M171 58h30l13 34h-56Z" style="fill:var(--k6)"/>
+<path d="M171 58h11l-9 34h-15Z" fill="#fff" opacity=".35"/>
+<path d="M157 90h58v4h-58Z" fill="#E9B95F"/>
+<g>
+<path d="M226 56h52v42h-52Z" style="fill:color-mix(in srgb,#E9B95F var(--kb),#000)"/>
+<path d="M230.5 60.5h43v33h-43Z" style="fill:color-mix(in srgb,#F6EADB var(--kb),#000)"/>
+<path d="M233 93.5c0-11 4-14 9-14s9 3 9 14Z" style="fill:color-mix(in srgb,#7FA8E4 var(--kb),#000)"/>
+<path d="M253 93.5c0-11 4-14 9-14s9 3 9 14Z" style="fill:color-mix(in srgb,#C97650 var(--kb),#000)"/>
+<circle cx="242" cy="74" r="5" style="fill:color-mix(in srgb,#C99A78 var(--kb),#000)"/>
+<path d="M236.8 74a5.2 5.2 0 0 1 10.4 0c-2-3-8.4-3-10.4 0Z" style="fill:color-mix(in srgb,#EDEDED var(--kb),#000)"/>
+<circle cx="262" cy="74" r="5" style="fill:color-mix(in srgb,#DDB08E var(--kb),#000)"/>
+<path d="M256.8 75a5.2 5.2 0 0 1 10.4 0c-1-4.5-9.4-4.5-10.4 0Z" style="fill:color-mix(in srgb,#5B352A var(--kb),#000)"/></g>
+<ellipse cx="122" cy="221" rx="58" ry="5" fill="#000" opacity="0.28"/>
+<g transform="translate(26 0)">
+<path d="M58 214l-4 10M134 214l4 10" stroke="#7C3B2C" stroke-width="6" stroke-linecap="round"/>
+<path d="M54 200v-76c0-20 12-28 42-28s42 8 42 28v76Z" fill="#C97650"/>
+<path d="M64 160v-34c0-14 8-20 32-20s32 6 32 20v34Z" fill="#DB8D64"/>
+<path d="M54 164h84v34H54Z" fill="#E8A47C"/>
+<path d="M54 184h84v32H54Z" fill="#C97650"/>
+<path d="M64 160v-34c0-14 8-20 32-20v54Z" fill="#fff" opacity=".1"/>
+<path d="M96 108v50M80 112c-3 14-3 32 0 46M112 112c3 14 3 32 0 46" fill="none" stroke="#C97650" stroke-width="2"/>
+<rect x="76" y="132" width="38" height="33" rx="8" transform="rotate(-9 95 148)" fill="#F6EADB"/>
+<path d="M79 145l33-5M81 156l33-5" stroke="#A9C6F0" stroke-width="3.5"/>
+<path d="M54 183h84v4H54Z" fill="#8E4630" opacity=".5"/>
+<path d="M40 160a13 13 0 0 1 26 0v56H48a8 8 0 0 1-8-8ZM126 160a13 13 0 0 1 26 0v48a8 8 0 0 1-8 8h-18Z" fill="#B4623F"/>
+<path d="M44 160a9 9 0 0 1 18 0M130 160a9 9 0 0 1 18 0" fill="none" stroke="#D98B5F" stroke-width="3" stroke-linecap="round"/></g>
+<g>
+<ellipse cx="284" cy="221" rx="74" ry="4.5" opacity="0.25" style="fill:color-mix(in srgb,#000 var(--kb),#000)"/>
+<path d="M222 166l-6 56M344 166l6 56" stroke-width="6" stroke-linecap="round" style="stroke:color-mix(in srgb,#7C3B2C var(--kb),#000)"/>
+<path d="M224 169h118v13H224Z" style="fill:color-mix(in srgb,#8E4630 var(--kb),#000)"/>
+<path d="M206 158h154v11H206Z" style="fill:color-mix(in srgb,#B4623F var(--kb),#000)"/>
+<path d="M206 158h154v3.5H206Z" style="fill:color-mix(in srgb,#D98B5F var(--kb),#000)"/>
+<path d="M216 143h70v15h-70Z" style="fill:color-mix(in srgb,#fff var(--kb),#000)"/>
+<rect x="218" y="137" width="12" height="10" rx="2" style="fill:color-mix(in srgb,#A9CBFA var(--kb),#000)"/>
+<rect x="231.4" y="137" width="12" height="10" rx="2" style="fill:color-mix(in srgb,#A9CBFA var(--kb),#000)"/>
+<rect x="244.8" y="137" width="12" height="10" rx="2" style="fill:color-mix(in srgb,#7FA8E4 var(--kb),#000)"/>
+<rect x="258.2" y="137" width="12" height="10" rx="2" style="fill:color-mix(in srgb,#7FA8E4 var(--kb),#000)"/>
+<rect x="271.6" y="137" width="12" height="10" rx="2" style="fill:color-mix(in srgb,#7FA8E4 var(--kb),#000)"/>
+<ellipse cx="250.8" cy="152.5" rx="3.2" ry="2.2" style="fill:color-mix(in srgb,#E9925A var(--kb),#000)"/>
+<ellipse cx="264.2" cy="152.5" rx="3.2" ry="2.2" style="fill:color-mix(in srgb,#E9925A var(--kb),#000)"/>
+<ellipse cx="277.6" cy="152.5" rx="3.2" ry="2.2" style="fill:color-mix(in srgb,#E9925A var(--kb),#000)"/>
+<path d="M216 156h70v2h-70Z" style="fill:color-mix(in srgb,#C3D2E8 var(--kb),#000)"/></g>
+<g transform="translate(298 60) scale(1.36)">
+<path d="M6 66h26l5 6H1Z" fill="#16305F"/>
+<rect width="38" height="68" rx="6" fill="#0F2348"/>
+<rect x="3" y="4" width="32" height="60" rx="3.5" fill="#fff"/>
+<rect x="8" y="11" width="22" height="3.5" rx="1.7" fill="#A9BEDD"/>
+<path d="M20 4h12a3.5 3.5 0 0 1 3 3.5V40Z" fill="#DCE9FB" opacity=".7"/>
+<rect x="8" y="17" width="14" height="2.5" rx="1.2" fill="#D3DFEF"/>
+<rect x="8" y="51" width="22" height="7" rx="3.5" fill="#DCE7F7"/>
+<g class="ok">
+<circle cx="19" cy="34" r="10.5" fill="#C3D2E8"/>
+<circle class="ok-on" cx="19" cy="34" r="10.5" fill="#2F9E6E"/></g>
+<clipPath id="tick">
+<path d="M11 28h17v13H11Z"/></clipPath>
+<g class="tick" clip-path="url(#tick)">
+<g class="tick-in">
+<path d="m14 34.5 3.5 3.5 7-7.5" fill="none" stroke="#fff" stroke-width="2.8" stroke-linecap="round" stroke-linejoin="round"/></g></g></g></svg>

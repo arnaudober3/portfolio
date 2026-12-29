@@ -1,12 +1,46 @@
-*,
-*::before,
-*::after {
+@font-face {
+  font-family: Figtree;
+  src: url(/fonts/figtree.woff2) format("woff2");
+  font-weight: 400 600;
+  font-display: swap;
+}
+
+/* Same width and height as Figtree, so nothing moves when the font arrives */
+@font-face {
+  font-family: "Figtree Fallback";
+  src: local("Arial"), local("Liberation Sans");
+  font-weight: 400;
+  ascent-override: 95%;
+  descent-override: 25%;
+  line-gap-override: 0%;
+}
+
+@font-face {
+  font-family: "Figtree Fallback";
+  src: local("Arial Bold"), local("Liberation Sans Bold");
+  font-weight: 600;
+  size-adjust: 95.33%;
+  ascent-override: 99.66%;
+  descent-override: 26.23%;
+  line-gap-override: 0%;
+}
+
+/* The colours of the scene (--s1, --r1, --k1…) come from src/scene.js */
+:root {
+  --bg: #151719;
+  --ink: #F4EFEB;
+  --dim: #B9B6B4;
+  --soft-out: cubic-bezier(.2, .8, .2, 1);
+  background: var(--bg);
+}
+
+* {
   box-sizing: border-box;
+  -webkit-tap-highlight-color: transparent;
 }
 
 body {
   margin: 0;
-  background: #F2F0EA;
 }
 
 a {
@@ -14,260 +48,623 @@ a {
   text-decoration: none;
 }
 
+button {
+  font: inherit;
+  color: inherit;
+  background: none;
+  border: 0;
+  padding: 0;
+  cursor: pointer;
+  text-align: left;
+  touch-action: manipulation;
+}
+
+h1,
+h2,
+p {
+  margin: 0;
+  font-weight: inherit;
+}
+
 :focus-visible {
-  outline: 2px solid #4F6358;
+  outline: 2px solid #fff;
   outline-offset: 3px;
-  border-radius: 6px;
+  border-radius: 14px;
 }
 
-@keyframes fadeUp {
-  from { opacity: 0; transform: translateY(18px); }
-  to { opacity: 1; transform: none; }
+.vh {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  overflow: hidden;
+  clip-path: inset(50%);
 }
 
-@keyframes lineUp {
-  from { transform: translateY(105%); }
-  to { transform: none; }
+/* Page */
+.page {
+  position: relative;
+  min-height: 100vh;
+  padding-bottom: 40px;
+  overflow: hidden;
+  background: var(--bg);
+  color: var(--ink);
+  font: 400 16px/1.45 Figtree, "Figtree Fallback", system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+
+.pic {
+  position: absolute;
+  inset: 0 0 auto;
+  height: 640px;
+}
+
+.pic > svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.pic::after {
+  content: "";
+  position: absolute;
+  inset: auto 0 -1px;
+  height: 200px;
+  background: linear-gradient(transparent, var(--bg) 92%);
 }
 
 .in {
-  opacity: 0;
-  animation: fadeUp .8s cubic-bezier(.2, .7, .2, 1) forwards;
+  position: relative;
+  max-width: 1000px;
+  margin: auto;
+  padding: 452px 16px 0;
 }
 
-.rise {
-  display: block;
-  overflow: hidden;
-  padding-bottom: .06em;
-}
-
-.rise > span {
-  display: block;
-  transform: translateY(105%);
-  animation: lineUp .9s cubic-bezier(.2, .8, .2, 1) forwards;
-}
-
-/* Layout */
-.split {
-  min-height: 100vh;
-  display: flex;
-  flex-direction: column;
-  gap: 36px;
-  padding: 48px 24px 40px;
-  background: #F2F0EA;
-  font-family: Manrope, sans-serif;
-  color: #262521;
-}
-
-.a-id {
-  margin-bottom: 20px;
+header {
   text-align: center;
 }
 
-.a-main {
-  display: flex;
-  flex-direction: column;
-  gap: 36px;
+h1 {
+  font-size: clamp(42px, 6vw, 64px);
+  line-height: 1.05;
+  font-weight: 600;
+  letter-spacing: -.025em;
 }
 
-/* Identity */
-.name {
-  margin: 0;
-  font-size: clamp(64px, 17vw, 120px);
-  line-height: .88;
-  letter-spacing: -.055em;
-  font-weight: 800;
-}
-
-.name .l2 > span {
-  font-weight: 300;
-  color: #4F6358;
-  animation-delay: .1s;
-}
-
-.role {
-  margin: 24px 0 0;
+header p {
+  margin-top: 8px;
   font-size: 18px;
-  color: #6E6C62;
-  animation-delay: .3s;
+  color: #E6E0DC;
 }
 
-/* Columns */
-.lbl {
-  margin: 0 0 14px;
-  padding: 14px 0 0;
-  border-top: 1px solid #262521;
-  font-size: 12px;
-  font-weight: 700;
-  letter-spacing: .12em;
-  text-transform: uppercase;
-  color: #262521;
+.soc {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  max-width: 440px;
+  margin: 28px auto 40px;
 }
 
-.links,
-.work,
-.also {
-  list-style: none;
-  margin: 0;
-  padding: 0;
-}
-
-.links {
-  animation-delay: .45s;
-}
-
-.a-proj {
-  animation-delay: .4s;
-}
-
-.a-also {
-  animation-delay: .55s;
-}
-
-.links li a,
-.also li a,
-.work a {
+.back {
   display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 12px;
-  width: 100%;
-  padding: 10px 0;
-  border-bottom: 1px solid #DCD7CC;
-  font-size: 17px;
-  transition: color .15s ease, padding .2s ease;
+  justify-content: center;
+  margin-top: 28px;
 }
 
-.links a {
-  font-weight: 600;
+.back .btn {
+  padding: 0 28px;
 }
 
-.also a {
-  font-weight: 500;
-  color: #3D3B36;
-}
-
-.links li a:hover,
-.also li a:hover,
-.work a:hover {
-  color: #4F6358;
-  padding-left: 6px;
-}
-
-.links svg,
-.also svg {
-  width: 15px;
-  height: 15px;
-  flex: none;
-  color: #8F897E;
-  transition: transform .2s ease, color .15s ease;
-}
-
-.links a:hover svg,
-.also a:hover svg {
-  transform: translate(2px, -2px);
-  color: #4F6358;
-}
-
-.wt {
-  display: block;
-  font-size: 17px;
-  font-weight: 600;
-  letter-spacing: -.01em;
-  line-height: 1.3;
-}
-
-.wd {
-  display: block;
-  margin: 3px 0 0;
+.foot {
+  margin-top: 28px;
+  text-align: center;
   font-size: 14px;
-  color: #6E6C62;
+  color: #A19E9C;
+}
+
+/* Buttons and tags */
+.btn {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  height: 48px;
+  padding: 0 16px;
+  border-radius: 24px;
+  font-size: 16px;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+  color: var(--ink);
+  background: #FFFFFF1C;
+  box-shadow: inset 0 1px 0 #FFFFFF38, inset 0 0 0 1px #FFFFFF12;
+  transition: transform .14s;
+}
+
+.btn:hover {
+  background-color: #FFFFFF30;
+}
+
+.btn:active {
+  transform: scale(.96);
+}
+
+.btn.p {
+  background: #F4EFEB;
+  color: #17181A;
+  box-shadow: none;
+}
+
+.btn.p:hover,
+.card:hover .btn.p {
+  background: #fff;
+}
+
+.btn.i {
+  flex: none;
+  width: 48px;
+  padding: 0;
+  z-index: 2;
+}
+
+.ic {
+  flex: none;
+  display: block;
+}
+
+/* Shown in place of the icon while the new tab opens */
+.ring {
+  display: none;
+  width: 18px;
+  height: 18px;
+  margin: 1px;
+  border-radius: 50%;
+  border: 2px solid currentColor;
+  border-right-color: transparent;
+  opacity: .8;
+}
+
+.busy .ring {
+  display: block;
+}
+
+.busy .ic {
+  display: none;
 }
 
 .tag {
-  margin-left: 6px;
-  font-size: 11px;
-  font-weight: 700;
-  letter-spacing: .08em;
-  text-transform: uppercase;
-  color: #4F6358;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  height: 32px;
+  padding: 0 12px 0 9px;
+  border-radius: 16px;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
+  background: #FFFFFF14;
 }
 
-.circ {
+/* Project cards */
+.grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 14px;
+}
+
+.card {
+  position: relative;
   display: flex;
-  color: #8F897E;
-  transition: transform .2s ease, color .15s ease;
+  flex-direction: column;
+  border-radius: 22px;
+  overflow: hidden;
+  background: linear-gradient(#25272A, #1E2022);
+  box-shadow: inset 0 1px 0 #FFFFFF1F;
 }
 
-.circ svg {
-  width: 15px;
-  height: 15px;
+.view {
+  position: relative;
+  height: 240px;
+  overflow: hidden;
 }
 
-.work a:hover .circ {
-  transform: translate(2px, -2px);
-  color: #4F6358;
+.sm .view {
+  height: 196px;
 }
 
-@media (min-width: 761px) {
-  .split {
-    display: grid;
-    grid-template-columns: repeat(3, minmax(0, 1fr));
-    grid-template-rows: 1fr auto;
-    column-gap: 48px;
-    row-gap: 72px;
-    max-width: 1120px;
-    margin: 0 auto;
-    padding: 72px 48px 56px;
+.sc {
+  display: block;
+  width: 100%;
+  height: 100%;
+  transition: transform .6s var(--soft-out);
+}
+
+.card:hover .sc {
+  transform: scale(1.03);
+}
+
+.tx {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding: 18px 20px 20px;
+}
+
+.hd {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  min-height: 32px;
+}
+
+.tx h2 {
+  font-size: 21px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -.01em;
+}
+
+.tx p {
+  color: var(--dim);
+  margin: 4px 0 18px;
+}
+
+.ft {
+  display: flex;
+  gap: 8px;
+  margin-top: auto;
+}
+
+.ft .p {
+  position: static;
+  flex: 1;
+  min-width: 0;
+}
+
+/* A transform here would shrink the area below to the button in mid-click, and lose the click */
+.ft .p:active {
+  transform: none;
+}
+
+/* The link covers its whole card, the copy button sits above it */
+.ft .p::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 22px;
+}
+
+/* Toast */
+.toast {
+  position: fixed;
+  z-index: 20;
+  left: 16px;
+  right: 16px;
+  bottom: 20px;
+  max-width: 380px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 12px 16px;
+  border-radius: 22px;
+  background: linear-gradient(#FFFFFF, #EFE8E3);
+  color: #17181A;
+  box-shadow: 0 12px 34px #000A;
+  transform: translateY(90px);
+  opacity: 0;
+  visibility: hidden;
+  transition: transform .4s cubic-bezier(.2, .9, .25, 1), opacity .25s, visibility .4s;
+}
+
+.toast.on {
+  transform: none;
+  opacity: 1;
+  visibility: visible;
+}
+
+.toast b {
+  display: block;
+  font-weight: 600;
+  line-height: 1.25;
+}
+
+.toast small {
+  display: block;
+  font-size: 14px;
+  color: #55524F;
+}
+
+.toast .ic {
+  width: 36px;
+  height: 36px;
+  padding: 8px;
+  border-radius: 50%;
+}
+
+.toast .good {
+  background: #CDE9DB;
+  color: #1C5B40;
+}
+
+.toast .wrong {
+  background: #F3CFC2;
+  color: #7C2B16;
+}
+
+.toast.bad .good,
+.toast:not(.bad) .wrong {
+  display: none;
+}
+
+/* Moving elements of the season: the ones that aren't showing don't run */
+.fx {
+  display: none;
+}
+
+[data-air~=snow] .fx-snow,
+[data-air~=petals] .fx-petals,
+[data-air~=leaves] .fx-leaves,
+[data-air~=swifts] .fx-swifts,
+[data-air~=fireflies] .fx-fireflies {
+  display: inline;
+}
+
+.arm {
+  transform-origin: 150px 95px;
+  transform: rotate(-14deg);
+}
+
+.ok {
+  transform-origin: 19px 34px;
+}
+
+@media (min-width: 700px) {
+  .big .view {
+    height: 272px;
   }
 
-  .a-id {
-    grid-column: 1 / -1;
+  .card.sm {
+    flex-direction: row;
+    align-items: stretch;
+    height: 96px;
+    border-radius: 20px;
+  }
+
+  .sm .view {
+    flex: none;
+    width: 96px;
+    height: auto;
+  }
+
+  .sm .sc {
+    position: absolute;
+    inset: 0;
+  }
+
+  .sm .tx {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-rows: auto auto;
+    align-content: center;
+    column-gap: 12px;
+    padding: 0 16px;
+  }
+
+  .sm .hd {
+    min-height: 0;
+  }
+
+  .sm h2 {
+    font-size: 17px;
+  }
+
+  .sm .tx p {
+    font-size: 15px;
+    line-height: 1.35;
+    margin: 3px 0 0;
+  }
+
+  .sm .ft {
+    grid-column: 2;
+    grid-row: 1 / 3;
     align-self: center;
     margin: 0;
-    text-align: center;
   }
 
-  .a-else {
-    grid-column: 1;
-    grid-row: 2;
-    align-self: start;
+  .sm .lb {
+    display: none;
   }
 
-  .a-main {
-    display: contents;
+  .sm .btn.p {
+    order: 2;
+    flex: none;
+    width: 48px;
+    padding: 0;
+    background: #FFFFFF1C;
+    color: var(--ink);
+    box-shadow: inset 0 1px 0 #FFFFFF38, inset 0 0 0 1px #FFFFFF12;
   }
 
-  .a-proj {
-    grid-column: 2;
-    grid-row: 2;
-    align-self: start;
+  .sm:hover .btn.p {
+    background: #F4EFEB;
+    color: #17181A;
   }
 
-  .a-also {
-    grid-column: 3;
-    grid-row: 2;
-    align-self: start;
+  .sm .ft .p::after {
+    border-radius: 20px;
+  }
+}
+
+@media (min-width: 1280px) {
+  .pic {
+    height: min(50vw, 800px);
   }
 
-  .name {
-    font-size: clamp(72px, 10vw, 148px);
+  .in {
+    padding-top: min(35.3vw, 565px);
+  }
+}
+
+@media (max-width: 699px) {
+  .pic {
+    height: 460px;
   }
 
-  .role {
-    font-size: 21px;
+  .in {
+    padding-top: 316px;
+  }
+
+  .grid {
+    gap: 12px;
+  }
+
+  .big {
+    grid-column: 1 / -1;
+  }
+
+  .view {
+    height: 180px;
+  }
+
+  .sm .view {
+    height: 112px;
+  }
+
+  .sm .tx {
+    padding: 12px 14px 14px;
+  }
+
+  .sm .hd {
+    min-height: 0;
+  }
+
+  .sm h2 {
+    font-size: 17px;
+  }
+
+  .sm .tx p {
+    font-size: 15px;
+    line-height: 1.35;
+    margin-bottom: 14px;
+  }
+
+  .soc .btn {
+    padding: 0 8px;
+    font-size: 15px;
   }
 }
 
 @media (prefers-reduced-motion: reduce) {
   * {
-    animation: none !important;
     transition: none !important;
   }
+}
 
-  .in,
-  .rise > span {
-    opacity: 1 !important;
-    transform: none !important;
-  }
+/* Only transform and opacity move */
+@media (prefers-reduced-motion: no-preference) {
+  .ring { animation: spin .8s linear infinite; }
+
+  .card { animation: up .7s var(--soft-out); }
+  .card:nth-child(2) { animation-duration: .85s; }
+  .card:nth-child(n+3) { animation-duration: 1s; }
+
+  /* Window */
+  .disc { animation: rise 1.6s var(--soft-out); }
+  .c3 { animation: cloud 18s ease-in-out infinite alternate; }
+  .c4 { animation: cloud 25s ease-in-out infinite alternate-reverse; }
+  .car { animation: caret 1.2s steps(1) infinite; }
+  [data-air~=snow] .snow { animation: snow 10s linear infinite; }
+  [data-air~=petals] .pet,
+  [data-air~=leaves] .lea { animation: leaf 10s linear infinite; }
+  [data-air~=swifts] .sw { animation: swift 16s ease-in-out infinite alternate; }
+  [data-air~=swifts] .s2 { animation-duration: 19s; }
+  [data-air~=swifts] .s3 { animation-duration: 23s; }
+  [data-air~=fireflies] .gl { animation: glow 4.4s ease-in-out infinite; }
+
+  /* Cards */
+  .sway2 { animation: sway 7s ease-in-out infinite alternate; }
+  .drift { animation: drift 9s linear infinite; transform-box: fill-box; transform-origin: center; }
+  .arm { animation: arm 5s ease-in-out infinite; }
+  .ok { animation: ok 6s ease-in-out infinite; }
+  .ok-on { animation: ok-on 6s ease-in-out infinite; }
+  .pen { animation: pen 7s ease-out infinite; }
+
+  /* Drawn from left to right: a clip slides one way, its content the other way */
+  .line { --by: -54px; animation: draw 7s ease-out infinite; }
+  .line-in { --by: 54px; animation: draw 7s ease-out infinite; }
+  .tick { --by: -17px; animation: draw 6s ease-out infinite; }
+  .tick-in { --by: 17px; animation: draw 6s ease-out infinite; }
+}
+
+@keyframes spin { to { transform: rotate(1turn); } }
+@keyframes up { from { opacity: 0; transform: translateY(26px); } }
+@keyframes rise { from { transform: translateY(120px); } }
+@keyframes cloud { from { transform: translateX(-5px); } to { transform: translateX(12px); } }
+@keyframes caret { 50% { opacity: 0; } }
+@keyframes glow { 0%, 100% { opacity: .1; } 50% { opacity: 1; } }
+
+@keyframes snow {
+  0% { transform: translate(0, 0); }
+  25% { transform: translate(-7px, 46px); }
+  50% { transform: translate(3px, 92px); }
+  75% { transform: translate(-6px, 138px); }
+  100% { transform: translate(2px, 186px); }
+}
+
+@keyframes leaf {
+  0% { transform: translate(18px, 0) rotate(-20deg); }
+  25% { transform: translate(-4px, 46px) rotate(70deg); }
+  50% { transform: translate(8px, 92px) rotate(130deg); }
+  75% { transform: translate(-18px, 138px) rotate(230deg); }
+  100% { transform: translate(-10px, 186px) rotate(300deg); }
+}
+
+@keyframes swift {
+  0% { transform: translate(-150px, 18px) rotate(-8deg); }
+  40% { transform: translate(-20px, -8px) rotate(6deg); }
+  70% { transform: translate(70px, 14px) rotate(-6deg); }
+  100% { transform: translate(180px, -20px) rotate(4deg); }
+}
+
+@keyframes sway {
+  from { transform: translateX(-1px) rotate(-.8deg); }
+  to { transform: translateX(1.5px) rotate(1deg); }
+}
+
+@keyframes drift {
+  0% { transform: translate(20px, -26px) rotate(-20deg); opacity: 0; }
+  10% { opacity: 1; }
+  85% { opacity: 1; }
+  100% { transform: translate(-34px, 96px) rotate(200deg); opacity: 0; }
+}
+
+@keyframes arm {
+  0%, 70% { transform: rotate(-14deg); }
+  78%, 84% { transform: rotate(0); }
+  94%, 100% { transform: rotate(-14deg); }
+}
+
+@keyframes ok {
+  0%, 14% { transform: scale(.8); }
+  22% { transform: scale(1.12); }
+  28%, 100% { transform: none; }
+}
+
+@keyframes ok-on {
+  0%, 14% { opacity: 0; }
+  22%, 100% { opacity: 1; }
+}
+
+@keyframes pen {
+  0%, 20% { transform: translateX(-48px); }
+  32%, 100% { transform: none; }
+}
+
+@keyframes draw {
+  0%, 20% { transform: translateX(var(--by)); }
+  32%, 100% { transform: none; }
 }
